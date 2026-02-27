@@ -79,3 +79,39 @@ and
  1038  ./xmlchange RUN_STARTDATE=1000-01-01
  1039  ./case.setup
 ```
+
+### 05. Check out
+```
+1040  vi replay.sh 
+ 1041  vi user_nl_clm
+ 1042  ls
+ 1043  vi ../aspen_sp_test0/
+ 1044  vi ../aspen_sp_test0/user_nl_clm
+ 1045  cp ../aspen_sp_test0/user_nl_clm .
+ 1046  vi ../aspen_sp_test0/user_nl_datm_streams 
+ 1047  vi user_nl_datm_streams 
+ 1048  cp ../aspen_sp_test0/user_nl_datm_streams .
+ 1049  vi user_nl_datm_streams 
+ 1050  history
+ 1051  vi user_nl_clm
+ 1052  ./preview_namelists 
+ 1053  ls
+
+```
+
+and check lnd_in files
+```
+1057  vi replay.sh 
+ 1058  vi user_nl_clm
+ 1059  vi user_nl_datm_streams 
+ 1060  cd CaseDocs/
+ 1061  ls
+ 1062  diff /glade/work/wwieder/snodgrass/aspen_bgc_52.028_PPT1.25_b_Sturm_2org_zbed_century_SPIN/CaseDocs/lnd_in lnd_in
+ 1063  diff /glade/work/wwieder/snodgrass/aspen_bgc_52.028_PPT1.25_b_Sturm_2org_zbed_century_SPIN/CaseDocs/lnd_in lnd_in | more
+```
+
+### 06 Case build and submit
+```
+qcmd -A UNAFXXX -- ./case.build
+
+```
