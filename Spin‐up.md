@@ -25,3 +25,11 @@ cd ~/code/my_ctsm_code/cime/scripts
 vi README.case # the code used to create a new case
 vi replay.sh # codes using xml changes are saved here
 ```
+Check out the files from SP case and make a copy to BGC_AD case
+```
+ 1044  vi ../aspen_sp_test0/user_nl_clm
+ 1045  cp ../aspen_sp_test0/user_nl_clm .
+ 1046  vi ../aspen_sp_test0/user_nl_datm_streams 
+ 1047  vi user_nl_datm_streams 
+
+```
