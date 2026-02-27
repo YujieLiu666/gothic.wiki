@@ -25,3 +25,7 @@ For SNODDY project, we are interested in project
 !hist_mfilt  = 1,438000
 ```
 Check out the NEON tutorial: [here](https://github.com/wwieder/CTSM-Tutorial/blob/NEON_Tutorial_2023/notebooks/ProjectExamples/customizeCase_parameterModifications.ipynb)
+
+
+Important notes: 
+** Since changing parameters in the model will change answers, we also need to spin up the model to generate new initial conditions files.
