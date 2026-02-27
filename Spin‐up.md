@@ -16,6 +16,8 @@
 * If you skip HR → your HIST run will drift heavily and be scientifically invalid.
 
 Some useful links
+<img width="798" height="146" alt="Screenshot 2026-02-27 at 10 52 07 AM" src="https://github.com/user-attachments/assets/6127b584-390b-46fa-9652-422a1d67a82e" />
+
 * https://metos-uio.github.io/CTSM-Norway-Documentation/spinup/ 
 * https://escomp.github.io/CTSM//users_guide/running-special-cases/Spinning-up-the-Satellite-Phenology-Model-CLMSP-spinup.html
 
@@ -35,3 +37,4 @@ cd ~/code/my_ctsm_code/cime/scripts
 * Forcing is DATM (prescribed atmospheric forcing
 * 1PT: single point forcing 
 * CLM60%BGC: CLM6.0, BGC (biogeochemistry) for accelerated spin-up
+<img width="798" height="146" alt="Screenshot 2026-02-27 at 10 52 07 AM" src="https://github.com/user-attachments/assets/7f92562a-7b5d-4938-956d-8fb01da4a32a" />
