@@ -1,10 +1,5 @@
 
 
-Some useful links
-<img width="798" height="146" alt="Screenshot 2026-02-27 at 10 52 07 AM" src="https://github.com/user-attachments/assets/6127b584-390b-46fa-9652-422a1d67a82e" />
-
-* https://metos-uio.github.io/CTSM-Norway-Documentation/spinup/ 
-* https://escomp.github.io/CTSM//users_guide/running-special-cases/Spinning-up-the-Satellite-Phenology-Model-CLMSP-spinup.html
 
 # AD
 01 Start a new case
