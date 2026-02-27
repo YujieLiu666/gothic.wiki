@@ -15,3 +15,9 @@ Welcome to the gothic wiki!
 * Uses correct initial carbon pools from HR
 * Runs with historical atmospheric CO₂, land use, nitrogen deposition, etc.
 * If you skip HR → your HIST run will drift heavily and be scientifically invalid.
+
+Some useful links
+
+* https://metos-uio.github.io/CTSM-Norway-Documentation/spinup/ 
+* https://escomp.github.io/CTSM//users_guide/running-special-cases/Spinning-up-the-Satellite-Phenology-Model-CLMSP-spinup.html
+
