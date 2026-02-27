@@ -115,17 +115,12 @@ and check lnd_in files
 qcmd -A UNAFXXX -- ./case.build
 
 ```
+
+
 Please note for AD, we only need to keep output variables
-```
-
-
-For AD, we only need to keep the output variables 
 
 ```
- fsurdat = '$CLM_USRDAT_DIR/surfdata_Gothic_aspen_hist_2000_16pfts_c260223.nc'
+fsurdat = '$CLM_USRDAT_DIR/surfdata_Gothic_aspen_hist_2000_16pfts_c260223.nc'
 
-hist_fincl1 = 'TOTECOSYSC', 'TOTECOSYSN', 'TOTSOMC', 'TOTSOMN', 'TOTVEGC', 'TOTVEGN',
-              'TLAI', 'GPP', 'CPOOL', 'NPP', 'TWS', 'H2OSNO'
-
-
+hist_fincl1 = 'TOTECOSYSC', 'TOTECOSYSN', 'TOTSOMC', 'TOTSOMN', 'TOTVEGC', 'TOTVEGN', 'TLAI', 'GPP', 'CPOOL', 'NPP', 'TWS', 'H2OSNO'
 ```
