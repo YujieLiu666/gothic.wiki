@@ -39,3 +39,37 @@ Check out the files from SP case and make a copy to BGC_AD case
 cd ~/code/my_ctsm_code/cime/scripts
 ./create_newcase --case /glade/work/lyujie/gothic/aspen_BGC_AD --res CLM_USRDAT --compset 2000_DATM%1PT_CLM60%BGC_SICE_SOCN_SROF_SGLC_SWAV_SESP --output-root /glade/derecho/scratch/lyujie/gothic --run-unsupported --user-mods-dir 
 ```
+Then, go to your case directory
+```
+cd /glade/work/lyujie/gothic/aspen_BGC_AD 
+ls
+vi README.case 
+vi replay.sh 
+vi ../aspen_sp_test0/replay.sh
+```
+
+## 04. xmlchange
+
+```
+ 1019  ./xmlchange --force CLM_USRDAT_DIR=/glade/derecho/scratch/lyujie/nldas/gothic/NLDAS_2025
+ 1020  ./xmlchange --force DATM_MODE=CLMNLDAS2
+ 1021  ./xmlchange --force PTS_LON=253.0625
+ 1022  ./xmlchange --force PTS_LAT=38.9375
+ 1023  vi replay.sh 
+ 1024  ./xmlchange --force DATM_PRESAERO=SSP3-7.0
+ 1025  ./xmlchange --force DATM_CO2_TSERIES=SSP3-7.0
+ 1026  ./xmlchange --force DATM_PRESNDEP=SSP3-7.0
+ 1027  ./xmlchange --force MPILIB=mpi-serial
+ 1028  ./xmlchange --force PIO_TYPENAME=netcdf
+ 1029  ./xmlchange --force --force STOP_OPTION=nyears
+ 1030  ./xmlchange --force --force DATM_YR_ALIGN=2000,DATM_YR_END=2019,DATM_YR_START=2000
+ 1031  ./xmlchange --force CLM_ACCELERATED_SPINUP=on
+ 1032  ./xmlchange --force --force CLM_FORCE_COLDSTART=on
+ 1033  ./xmlchange --force --force STOP_N=100
+ 1034  ./xmlchange --force --force RESUBMIT=1
+ 1035  ./xmlchange --force RUN_STARTDATE=1000-01-01
+ 1036  ./xmlchange DATM_YR_START=2000,DATM_YR_END=2000,DATM_YR_ALIGN=2000
+ 1037  ./xmlchange CLM_ACCELERATED_SPINUP=on,CLM_FORCE_COLDSTART=on
+ 1038  ./xmlchange RUN_STARTDATE=1000-01-01
+ 1039  ./case.setup
+```
