@@ -56,6 +56,12 @@ vi ../aspen_sp_test0/replay.sh
  1021  ./xmlchange --force PTS_LON=253.0625
  1022  ./xmlchange --force PTS_LAT=38.9375
  1023  vi replay.sh 
+
+```
+
+and 
+
+```
  1024  ./xmlchange --force DATM_PRESAERO=SSP3-7.0
  1025  ./xmlchange --force DATM_CO2_TSERIES=SSP3-7.0
  1026  ./xmlchange --force DATM_PRESNDEP=SSP3-7.0
