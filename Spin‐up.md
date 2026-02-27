@@ -20,3 +20,8 @@ cd ~/code/my_ctsm_code/cime/scripts
 
 ## 02 Check out two files
 <img width="798" height="146" alt="Screenshot 2026-02-27 at 10 52 07 AM" src="https://github.com/user-attachments/assets/7f92562a-7b5d-4938-956d-8fb01da4a32a" />
+
+```
+vi README.case # the code used to create a new case
+vi replay.sh # codes using xml changes are saved here
+```
