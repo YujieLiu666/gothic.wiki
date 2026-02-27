@@ -14,4 +14,4 @@ cd /glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/
 ! read the header of the files 
 ncdump -h /glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/ctsm60_params.c260204.nc  | more
 ```
-Check out the NEON tutorial: [text](url)
+Check out the NEON tutorial: [here](https://github.com/wwieder/CTSM-Tutorial/blob/NEON_Tutorial_2023/notebooks/ProjectExamples/customizeCase_parameterModifications.ipynb)
