@@ -33,3 +33,9 @@ Check out the files from SP case and make a copy to BGC_AD case
  1047  vi user_nl_datm_streams 
 
 ```
+
+## 03. Submit a new case
+```
+cd ~/code/my_ctsm_code/cime/scripts
+./create_newcase --case /glade/work/lyujie/gothic/aspen_BGC_AD --res CLM_USRDAT --compset 2000_DATM%1PT_CLM60%BGC_SICE_SOCN_SROF_SGLC_SWAV_SESP --output-root /glade/derecho/scratch/lyujie/gothic --run-unsupported --user-mods-dir 
+```
