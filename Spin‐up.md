@@ -80,7 +80,7 @@ and
  1039  ./case.setup
 ```
 
-### 05. Check out
+## 05. Check out
 ```
 1040  vi replay.sh 
  1041  vi user_nl_clm
@@ -110,7 +110,7 @@ and check lnd_in files
  1063  diff /glade/work/wwieder/snodgrass/aspen_bgc_52.028_PPT1.25_b_Sturm_2org_zbed_century_SPIN/CaseDocs/lnd_in lnd_in | more
 ```
 
-### 06 Case build and submit
+## 06. Case build and submit
 ```
 qcmd -A UNAFXXX -- ./case.build
 
