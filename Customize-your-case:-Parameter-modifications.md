@@ -28,4 +28,5 @@ Check out the NEON tutorial: [here](https://github.com/wwieder/CTSM-Tutorial/blo
 
 
 Important notes: 
+
 ** Since changing parameters in the model will change answers, we also need to spin up the model to generate new initial conditions files.
