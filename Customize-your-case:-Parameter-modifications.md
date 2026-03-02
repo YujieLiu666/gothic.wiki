@@ -93,7 +93,7 @@ Then, navigate to your new case directory
  1028  vi user_nl_clm 
  1030  ./preview_namelists
 ```
-
+`./preview_namelists` generates the model namelist files (like lnd_in, drv_in, atm_in, etc.) based on all your XML settings without actually running the model.
 It is always good to look at lnd_in file before submit a new case
 ```
 cd aspen_bgc_test1_AD/
