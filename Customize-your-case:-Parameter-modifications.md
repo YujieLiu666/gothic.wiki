@@ -18,11 +18,11 @@ ncdump -h /glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/ctsm60_para
 For SNODDY project, we are interested in project 
 ```
 !BGC case
-!hist_fincl2 = 'AR','ELAI','FCEV','FCTR','FGEV','FIRA','FSA','FSH','GPP','H2OSOI', 'RR', 'NPP_NUPTAKE',
-!             'HR','SNOW_DEPTH','TBOT','TSOI','SOILC_vr','NET_NMIN_vr','W_SCALAR','T_SCALAR','O_SCALAR'
+hist_fincl2 = 'AR','ELAI','FCEV','FCTR','FGEV','FIRA','FSA','FSH','GPP','H2OSOI', 'RR', 'NPP_NUPTAKE',
+            'HR','SNOW_DEPTH','TBOT','TSOI','SOILC_vr','NET_NMIN_vr','W_SCALAR','T_SCALAR','O_SCALAR'
 ! this allows for daily h1 data files, for long runs
-!hist_nhtfrq = 0,-24
-!hist_mfilt  = 1,438000
+hist_nhtfrq = 0,-24
+hist_mfilt  = 1,438000
 ```
 Check out the NEON tutorial: [here](https://github.com/wwieder/CTSM-Tutorial/blob/NEON_Tutorial_2023/notebooks/ProjectExamples/customizeCase_parameterModifications.ipynb)
 
