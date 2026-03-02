@@ -125,3 +125,20 @@ fsurdat = '$CLM_USRDAT_DIR/surfdata_Gothic_aspen_hist_2000_16pfts_c260223.nc'
 hist_fincl1 = 'TOTECOSYSC', 'TOTECOSYSN', 'TOTSOMC', 'TOTSOMN', 'TOTVEGC', 'TOTVEGN', 'TLAI', 'GPP', 'CPOOL', 'NPP', 'TWS', 'H2OSNO'
 ```
 # Post AD
+First go back to your case directory
+```
+./xmlchange RESUBMIT=0
+./xmlchange RUN_STARTDATE=1500-01-01
+./xmlchange CLM_FORCE_COLDSTART=off
+./xmlchange CLM_ACCELERATED_SPINUP=off
+./xmlchange CONTINUE_RUN=FALSE
+vi user_nl_cl # add the path for the file of AD
+```
+In the `user_nl_clm`, add the line below:
+```
+finidat = ‘/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC_AD[.clm2.r.1200-01-01-00000.nc](http://.clm2.r.1200-01-01-00000.nc/)’
+```
+Another way to do that is to put this line in terminal:
+```
+echo "finidat = '/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC_AD.clm2.r.1200-01-01-00000.nc'">> user_nl_clm
+```
