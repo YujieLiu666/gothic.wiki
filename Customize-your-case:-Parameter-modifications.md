@@ -63,3 +63,32 @@ print("Wrote modified parameter file to:")
 print(path_out)
 ```
 However, sometimes xarray may change the format of nc files, it is better to follow the instruction [here](https://escomp.github.io/CTSM/users_guide/using-clm-tools/paramfile-tools.html).
+
+Now we need to submit a new case. First, make a copy of the old case:
+```
+cd my_ctsm_code/
+ls
+cd cime
+ls
+cd scripts/
+ls
+./create_clone --help
+./create_clone --case /glade/work/lyujie/gothic/aspen_bgc_test1_AD --clone /glade/work/lyujie/gothic/aspen_BGC_AD --keepexe
+```
+Then, navigate to your new case directory
+```
+ 1013  work
+ 1015  cd gothic/aspen_bgc_test1_AD
+ 1018  ./xmlchange --force --force DATM_YR_ALIGN=2000,DATM_YR_END=2019,DATM_YR_START=2000
+ 1019  ./xmlchange --force CLM_ACCELERATED_SPINUP=on
+ 1020  ./xmlchange --force --force CLM_FORCE_COLDSTART=on
+ 1021  ./xmlchange --force --force STOP_N=100
+ 1022  ./xmlchange --force --force RESUBMIT=1
+ 1023  ./xmlchange --force RUN_STARTDATE=1000-01-01
+ 1024  ./xmlchange DATM_YR_START=2000,DATM_YR_END=2000,DATM_YR_ALIGN=2000
+ 1025  ./xmlchange CLM_ACCELERATED_SPINUP=on,CLM_FORCE_COLDSTART=on
+ 1026  ./xmlchange RUN_STARTDATE=1000-01-01
+ 1027  ./case.setup
+ 1028  vi user_nl_clm 
+ 1030  ./preview_namelists
+```
