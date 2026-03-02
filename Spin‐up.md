@@ -132,7 +132,7 @@ First go back to your case directory
 ./xmlchange CLM_FORCE_COLDSTART=off
 ./xmlchange CLM_ACCELERATED_SPINUP=off
 ./xmlchange CONTINUE_RUN=FALSE
-vi user_nl_cl # add the path for the file of AD
+vi user_nl_cl # add the path for the outputfile from AD
 ```
 In the `user_nl_clm`, add the line below:
 ```
