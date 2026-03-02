@@ -99,6 +99,12 @@ cd aspen_bgc_test1_AD/
 diff CaseDocs/lnd_in ../aspen_BGC_AD/CaseDocs/lnd_in
 ./case.submit
 ```
+spinup_state = 2 for AD
+spinup_state = 0 for post AD
+<img width="875" height="550" alt="image" src="https://github.com/user-attachments/assets/1af9a6de-b467-4fd0-ad29-8e89014a513b" />
+<- new case
+-> old case
+
 Sometimes, after you submit a case, you find you did not set up enough wall time!
 ```
 qstat -u $USER
