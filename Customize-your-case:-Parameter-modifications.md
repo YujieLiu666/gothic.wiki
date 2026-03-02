@@ -92,3 +92,18 @@ Then, navigate to your new case directory
  1028  vi user_nl_clm 
  1030  ./preview_namelists
 ```
+
+It is always good to look at lnd_in file before submit a new case
+```
+cd aspen_bgc_test1_AD/
+diff CaseDocs/lnd_in ../aspen_BGC_AD/CaseDocs/lnd_in
+./case.submit
+```
+Sometimes, after you submit a case, you find you did not set up enough wall time!
+```
+qstat -u $USER
+qdel 5258686 
+qdel 5258687
+./xmlchange --subgroup case.run JOB_WALLCLOCK_TIME=3:00:00
+./case.submit
+```
