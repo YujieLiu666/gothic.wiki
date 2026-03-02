@@ -36,4 +36,30 @@ Check out the NEON tutorial: [here](https://github.com/wwieder/CTSM-Tutorial/blo
 
 Important notes: 
 
-** Since changing parameters in the model will change answers, we also need to spin up the model to generate new initial conditions files.
+* Since changing parameters in the model will change answers, we also need to spin up the model to generate new initial conditions files.
+
+Then you use python to change the parameter file
+```
+import xarray as xr
+import netCDF4
+path_in  = "/glade/work/lyujie/gothic/ctsm60_params_modified.nc"
+path_out = "/glade/work/lyujie/gothic/ctsm60_params_test1.nc"
+
+ds = xr.open_dataset(path_in)
+print(list(ds.variables))
+
+ds['q10_hr'] = 2.1
+# Increase SOM decomposition by + 10%
+for var in ['k_s1', 'k_s2', 'k_s3', 'k_s4']: # Those parameters are for CN model, not century model
+    if var in ds:
+        ds[var] = ds[var] * 1.1
+for var in ['bgc_tau_s1', 'bgc_tau_s2', 'bgc_tau_s3']: # For century model
+    if var in ds:
+        ds[var] = ds[var] * 1.1
+
+ds.to_netcdf(path_out)
+
+print("Wrote modified parameter file to:")
+print(path_out)
+```
+However, sometimes xarray may change the format of nc files, it is better to follow the instruction [here](https://escomp.github.io/CTSM/users_guide/using-clm-tools/paramfile-tools.html).
