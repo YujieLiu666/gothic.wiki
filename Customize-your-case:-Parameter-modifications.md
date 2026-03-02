@@ -14,6 +14,13 @@ cd /glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/
 ! read the header of the files 
 ncdump -h /glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/ctsm60_params.c260204.nc  | more
 ```
+Then make a copy to my own directory `/glade/work/lyujie/gothic`
+
+```
+cp /glade/campaign/cesm/cesmdata/inputdata/lnd/clm2/paramdata/ctsm60_params.c260204.nc \
+   /glade/work/lyujie/gothic/ctsm60_params_modified.nc
+
+```
 
 For SNODDY project, we are interested in project 
 ```
