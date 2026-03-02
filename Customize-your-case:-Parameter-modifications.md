@@ -63,6 +63,7 @@ print("Wrote modified parameter file to:")
 print(path_out)
 ```
 However, sometimes xarray may change the format of nc files, it is better to follow the instruction [here](https://escomp.github.io/CTSM/users_guide/using-clm-tools/paramfile-tools.html).
+Read the documentation for models [here](https://escomp.github.io/CTSM/tech_note/Decomposition/CLM50_Tech_Note_Decomposition.html).
 
 Now we need to submit a new case. First, make a copy of the old case:
 ```
