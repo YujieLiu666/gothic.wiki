@@ -170,7 +170,73 @@ finidat = '/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC_AD.cl
 Then submit the case again.
 # HIST
 For HIST, we need to create a new folder, using the user_mod from SP case.
-Base on initial conditions of 1700, when we need to refer a specific initial condition we need to use the hybrid mode
+```
+cd ~
+cd code 
+cd my_ctsm_code/cime/scripts
+./query_config 
+./query_config --compset clm
+./create_newcase --case /glade/work/lyujie/gothic/aspen_BGC_HIST --res CLM_USRDAT --compset 2000_DATM%1PT_CLM60%BGC_SICE_SOCN_SROF_SGLC_SWAV_SESP --output-root /glade/derecho/scratch/lyujie/gothic --run-unsupported --user-mods-dir /glade/derecho/scratch/lyujie/nldas/gothic/user_mods
+
+```
+Then navigate to the case directory
+```
+cd aspen_BGC_HIST/
+vi user_nl_clm 
+```
+
+In `user_nl_clm `, please modify the files as 
+```
+finidat = '/glade/derecho/scratch/lyujie/gothic/archive/aspen_BGC_AD/rest/1700-01-01-00000/aspen_BGC_AD.clm2.r.1700-01-01-00000.nc'
+! output file time stamps
+hist_nhtfrq = 0,-24
+hist_mfilt  = 1,438000
+! Use a fixed, globally constant minimum daylength threshold for deciding when leaves appear.
+ min_critical_dayl_method = 'Constant'
+
+```
+Then, wq `user_nl_clm `, add the codes below
+```
+1082  ./case.setup
+qcmd -- ./case.build
+qcmd -A UNAF0xxx -- ./case.build
+./xmlchange CLM_FORCE_COLDSTART=off
+qcmd -A UNAF xxx -- ./case.build
+ ./xmlquery CLM_FORCE_COLDSTART
+ vi user_nl_clm
+ qcmd -A UNAF0007 -- ./case.build
+./xmlchange RUN_TYPE=hybrid
+./preview_namelists 
+ diff CaseDocs/lnd_in ../aspen_BGC_AD/CaseDocs/lnd_in | more
+vi ../aspen_BGC_AD/user_nl_clm
+vi user_nl_clm
+vi ../aspen_BGC_AD/replay.sh 
+./xmlchange CLM_FORCE_COLDSTART=off
+./xmlchange CLM_ACCELERATED_SPINUP=off
+./xmlchange CONTINUE_RUN=FALSE
+./preview_namelists 
+diff CaseDocs/lnd_in ../aspen_BGC_AD/CaseDocs/lnd_in | more
+./xmlquery STOP_N
+./xmlquery STOP_OPTION
+./xquery -p DATM
+./xmlquery -p DATM
+./xmlquery -p DATM,START
+./xmlquery -p DATM,RUN_START_DATE
+vi user_nl_datm_streams 
+./xmlchange DATM_YR_END=2024
+./xmlchange RUN_STARTDATE=2000-01-01
+./xmlchange STOP_N=25
+./xmlquery -p DATM,RUN_STARTDATE
+vi env_run.xml 
+vi ../aspen_BGC_AD/replay.sh 
+./xmlchange --subgroup case.run JOB_WALLCLOCK_TIME=2:00:00
+vi env_workflow.xml 
+vi replay.sh 
+vi user_nl_datm_streams 
+
+```
+
+HIST is based on initial conditions of 1700, when we need to refer a specific initial condition we need to use the hybrid mode
 ```
 /xmlchange RUN_TYPE=hybrid
 ```
@@ -180,6 +246,7 @@ min_critical_dayl_method = 'Constant' to user_nl_clm
 ```
 Check out `replay.sh`
 ```
+
 ./xmlchange CLM_FORCE_COLDSTART=off
 
 ./xmlchange CLM_ACCELERATED_SPINUP=off
