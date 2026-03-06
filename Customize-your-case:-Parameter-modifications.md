@@ -65,6 +65,10 @@ print(path_out)
 However, sometimes xarray may change the format of nc files, it is better to follow the instruction [here](https://escomp.github.io/CTSM/users_guide/using-clm-tools/paramfile-tools.html).
 Read the documentation for models [here](https://escomp.github.io/CTSM/tech_note/Decomposition/CLM50_Tech_Note_Decomposition.html).
 
+Then in your case directory, please modify `user_nl_clm`,
+```
+paramfile = '/glade/work/lyujie/gothic/ctsm60_params_test1.nc'
+```
 Now we need to submit a new case. First, make a copy of the old case:
 ```
 cd my_ctsm_code/
