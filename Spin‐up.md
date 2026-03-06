@@ -127,7 +127,7 @@ hist_fincl1 = 'TOTECOSYSC', 'TOTECOSYSN', 'TOTSOMC', 'TOTSOMN', 'TOTVEGC', 'TOTV
 # Post AD
 First go back to your case directory
 ```
-./xmlchange RESUBMIT=0
+./xmlchange RESUBMIT=1 
 ./xmlchange RUN_STARTDATE=1500-01-01
 ./xmlchange CLM_FORCE_COLDSTART=off
 ./xmlchange CLM_ACCELERATED_SPINUP=off
@@ -146,6 +146,7 @@ echo "finidat = '/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC
 Then do case setup and submit 
 ```
 ./case.setup
- ./case.submit
+./case.submit
 
 ```
+Then rebsmit 1600-1700, 
