@@ -142,3 +142,10 @@ Another way to do that is to put this line in terminal:
 ```
 echo "finidat = '/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC_AD.clm2.r.1200-01-01-00000.nc'">> user_nl_clm
 ```
+
+Then do case setup and submit 
+```
+./case.setup
+ ./case.submit
+
+```
