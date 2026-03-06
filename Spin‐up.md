@@ -127,7 +127,7 @@ hist_fincl1 = 'TOTECOSYSC', 'TOTECOSYSN', 'TOTSOMC', 'TOTSOMN', 'TOTVEGC', 'TOTV
 # Post AD
 First go back to your case directory
 ```
-./xmlchange RESUBMIT=1 
+./xmlchange RESUBMIT=0
 ./xmlchange RUN_STARTDATE=1500-01-01
 ./xmlchange CLM_FORCE_COLDSTART=off
 ./xmlchange CLM_ACCELERATED_SPINUP=off
@@ -149,4 +149,21 @@ Then do case setup and submit
 ./case.submit
 
 ```
-Then rebsmit 1600-1700, 
+Then we checked out the results for post AD for July:
+```
+module load nco
+module load nco
+lyujie@derecho3:/glade/derecho/scratch/lyujie/gothic/archive/aspen_BGC_AD/lnd/hist> ncrcat aspen_BGC_AD.clm2.h0a*16*07.nc temp.nc
+```
+Then, using `ncview` to view the temp.nc. We found:
+* * Weird patterns in LAI and GPP, 
+* * Total soil organic pattern, should be more flat.
+* * That suggests we need more years for post AD. 
+Therefore, we submit post AD for another 100 years.
+```
+/xmlchange CONTINUE_RUN=TRUE
+```
+Also, you need to change 
+```
+finidat = '/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC_AD.clm2.r.1600-01-01-00000.nc'
+```
