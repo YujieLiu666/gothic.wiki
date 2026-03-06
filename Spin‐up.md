@@ -168,6 +168,12 @@ Also, you need to change
 finidat = '/glade/derecho/scratch/lyujie/gothic/aspen_BGC_AD/run/aspen_BGC_AD.clm2.r.1600-01-01-00000.nc'
 ```
 Then submit the case again.
+
+Next time, you can do resubmit from the very beginning 
+```
+./xmlchange RESUBMIT=1
+
+```
 # HIST
 For HIST, we need to create a new folder, using the user_mod from SP case.
 ```
