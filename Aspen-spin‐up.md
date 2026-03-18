@@ -51,33 +51,32 @@ vi ../aspen_sp_test0/replay.sh
 ## 04. xmlchange
 
 ```
- 1019  ./xmlchange --force CLM_USRDAT_DIR=/glade/derecho/scratch/lyujie/nldas/gothic/NLDAS_2025
- 1020  ./xmlchange --force DATM_MODE=CLMNLDAS2
- 1021  ./xmlchange --force PTS_LON=253.0625
- 1022  ./xmlchange --force PTS_LAT=38.9375
- 1023  vi replay.sh 
+./xmlchange --force CLM_USRDAT_DIR=/glade/derecho/scratch/lyujie/nldas/gothic/NLDAS_2025
+./xmlchange --force DATM_MODE=CLMNLDAS2
+./xmlchange --force PTS_LON=253.0625
+./xmlchange --force PTS_LAT=38.9375
 
 ```
 
 and 
 
 ```
- 1024  ./xmlchange --force DATM_PRESAERO=SSP3-7.0
- 1025  ./xmlchange --force DATM_CO2_TSERIES=SSP3-7.0
- 1026  ./xmlchange --force DATM_PRESNDEP=SSP3-7.0
- 1027  ./xmlchange --force MPILIB=mpi-serial
- 1028  ./xmlchange --force PIO_TYPENAME=netcdf
- 1029  ./xmlchange --force --force STOP_OPTION=nyears
- 1030  ./xmlchange --force --force DATM_YR_ALIGN=2000,DATM_YR_END=2019,DATM_YR_START=2000
- 1031  ./xmlchange --force CLM_ACCELERATED_SPINUP=on
- 1032  ./xmlchange --force --force CLM_FORCE_COLDSTART=on
- 1033  ./xmlchange --force --force STOP_N=100
- 1034  ./xmlchange --force --force RESUBMIT=1
- 1035  ./xmlchange --force RUN_STARTDATE=1000-01-01
- 1036  ./xmlchange DATM_YR_START=2000,DATM_YR_END=2000,DATM_YR_ALIGN=2000
- 1037  ./xmlchange CLM_ACCELERATED_SPINUP=on,CLM_FORCE_COLDSTART=on
- 1038  ./xmlchange RUN_STARTDATE=1000-01-01
- 1039  ./case.setup
+./xmlchange --force DATM_PRESAERO=SSP3-7.0
+./xmlchange --force DATM_CO2_TSERIES=SSP3-7.0
+./xmlchange --force DATM_PRESNDEP=SSP3-7.0
+./xmlchange --force MPILIB=mpi-serial
+./xmlchange --force PIO_TYPENAME=netcdf
+./xmlchange --force --force STOP_OPTION=nyears
+./xmlchange --force --force DATM_YR_ALIGN=2000,DATM_YR_END=2019,DATM_YR_START=2000
+./xmlchange --force CLM_ACCELERATED_SPINUP=on
+./xmlchange --force --force CLM_FORCE_COLDSTART=on
+./xmlchange --force --force STOP_N=100
+./xmlchange --force --force RESUBMIT=1
+./xmlchange --force RUN_STARTDATE=1000-01-01
+./xmlchange DATM_YR_START=2000,DATM_YR_END=2000,DATM_YR_ALIGN=2000
+./xmlchange CLM_ACCELERATED_SPINUP=on,CLM_FORCE_COLDSTART=on
+./xmlchange RUN_STARTDATE=1000-01-01
+./case.setup
 ```
 
 ## 05. Check out
