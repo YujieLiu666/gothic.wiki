@@ -60,3 +60,8 @@ Then
 ```
 I get error message like 'LM build-namelist::CLMBuildNamelist::setup_logic_cnphenology() : min_critical_dayl_method should only be set if use_cn is on'. Thus, I comment out `! min_critical_dayl_method = 'Constant'` in `user_nl_clm`.
 
+In the end, I submitted the case:
+```
+./case.submit
+qstat -u $USER
+```
