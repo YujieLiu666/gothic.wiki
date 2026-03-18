@@ -21,6 +21,8 @@ cp -r /glade/derecho/scratch/lyujie/nldas/gothic/NLDAS_2025 \
 ```
 Create a new case
 ```
+CASEDIR=/glade/work/lyujie/gothic/conifer_test0
+echo $CASEDIR
 /glade/u/home/lyujie/code/my_ctsm_code/cime/scripts/create_newcase \
     --case "${CASEDIR}" \
     --res CLM_USRDAT \
@@ -32,20 +34,29 @@ Create a new case
 Then, I checked `user_nl_clm`, and I made some changes:
 
 ```
+cd /glade/work/lyujie/gothic/conifer_test0
 echo "fsurdat = '/glade/derecho/scratch/lyujie/nldas/gothic_conifer/surfdata_Gothic_conifer_hist_2000_16pfts_c260318.nc'" >> user_nl_clm
 echo "hist_nhtfrq = 0,-24" >> user_nl_clm
 echo "hist_mfilt  = 1,438000" >> user_nl_clm
 echo "hist_fincl2 = 'FCEV','FCTR','FGEV','FIRA','FSA','FSH','FPSN','H2OSOI','SNOW_DEPTH','TBOT','TSOI'" >> user_nl_clm
 ```
-Then, I check 'user_nl_datm_streams', which was empty for my new conifer SP case. I make a copy of the file from aspen SP.
+Check last few lines of the file:
+
 ```
-cd /glade/derecho/scratch/lyujie/nldas/gothic_conifer
-cp /glade/work/lyujie/gothic/aspen_sp_test0/user_nl_datm_streams .
+tail -n 10 user_nl_clm
 ```
-I checked `reply.sh` for the aspen SP case, and then I did some `xmlchange`:
+Then, I check 'user_nl_datm_streams', but I did not make any changes.
+
+I checked `reply.sh` for the aspen SP case, it is not empty!!!
+And then I make one change to `xmlchange`:
 ```
 cd /glade/work/lyujie/gothic/conifer_test0
 ./xmlchange --force CLM_USRDAT_DIR=/glade/derecho/scratch/lyujie/nldas/gothic_conifer/NLDAS_2025
 ```
-Then, I 
+Then
+```
+./case.setup
+./case.build
+```
+I get error message like 'LM build-namelist::CLMBuildNamelist::setup_logic_cnphenology() : min_critical_dayl_method should only be set if use_cn is on'. Thus, I comment out `! min_critical_dayl_method = 'Constant'` in user_nl_clm.
 
