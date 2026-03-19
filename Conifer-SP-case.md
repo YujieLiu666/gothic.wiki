@@ -75,5 +75,5 @@ qstat -u $USER
 After running, the output can be found here:
 
 ```
-/glade/derecho/scratch/lyujie/gothic/archive/conifer_test0/lnd/hist>
+/glade/derecho/scratch/lyujie/gothic/archive/conifer_test0/lnd/hist
 ```
