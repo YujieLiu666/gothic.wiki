@@ -51,7 +51,7 @@ Then I did some `xlmchange`
 ./xmlchange RUN_STARTDATE=1000-01-01
 
 ```
-I check user_nl_clm, changed the surface data, and uncomment `min_critical_dayl_method = 'Constant'`
+
 Make sure surface data is updated: 
 ```
 echo "fsurdat = '/glade/derecho/scratch/lyujie/nldas/gothic_conifer/surfdata_Gothic_conifer_hist_2000_16pfts_c260318.nc'" >> user_nl_clm
