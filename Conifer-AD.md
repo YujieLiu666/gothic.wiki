@@ -35,6 +35,11 @@ Then I did some `xlmchange`
 ./xmlchange DATM_YR_START=2000,DATM_YR_END=2000,DATM_YR_ALIGN=2000
 ./xmlchange CLM_ACCELERATED_SPINUP=on,CLM_FORCE_COLDSTART=on
 ./xmlchange RUN_STARTDATE=1000-01-01
-./case.setup
+
 ```
 I check user_nl_clm, changed the surface data, and uncomment `min_critical_dayl_method = 'Constant'`
+Make sure surface data is updated: 
+```
+echo "fsurdat = '/glade/derecho/scratch/lyujie/nldas/gothic_conifer/surfdata_Gothic_conifer_hist_2000_16pfts_c260318.nc'" >> user_nl_clm
+
+```
