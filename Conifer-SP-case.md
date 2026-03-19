@@ -58,6 +58,7 @@ Then, I have to comment out this line in `user_nl_clm`
 ```
 min_critical_dayl_method = 'Constant'
 ```
+This parameter is only valid when CN (Carbon-Nitrogen model) is active. Question, how did we tell model to used SP or BGC?
 
 Next, 
 ```
