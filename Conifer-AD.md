@@ -55,5 +55,43 @@ Then I did some `xlmchange`
 Make sure surface data is updated: 
 ```
 echo "fsurdat = '/glade/derecho/scratch/lyujie/nldas/gothic_conifer/surfdata_Gothic_conifer_hist_2000_16pfts_c260318.nc'" >> user_nl_clm
+```
 
+Modify `user_nl_clm`,
+
+```
+cat << EOF >> user_nl_clm
+hist_fincl1 = 'TOTECOSYSC', 'TOTECOSYSN', 'TOTSOMC', 'TOTSOMN', 'TOTVEGC', 'TOTVEGN', \
+              'TLAI', 'GPP', 'CPOOL', 'NPP', 'TWS', 'H2OSNO'
+
+! offset depends on parameter crit_dayl
+min_critical_dayl_method = 'Constant'
+EOF
+
+```
+Then update `user_nl_datm_streams'
+
+```
+cat << EOF >> user_nl_datm_streams
+CLMNLDAS2.Solar:datafiles=\$CLM_USRDAT_DIR/clmforc.NLDAS2.c2025.Solar.gothic.2000-2009.nc,\$CLM_USRDAT_DIR/clmforc.NLDAS2.c2025.Solar.gothic.2010-2019.nc
+CLMNLDAS2.Solar:mapalgo=none
+CLMNLDAS2.Solar:meshfile=none
+CLMNLDAS2.Solar:taxmode=cycle
+CLMNLDAS2.Solar:dtlimit=30
+
+CLMNLDAS2.Precip:datafiles=\$CLM_USRDAT_DIR/clmforc.NLDAS2.c2025.Precip.gothic.2000-2009.nc,\$CLM_USRDAT_DIR/clmforc.NLDAS2.c2025.Precip.gothic.2010-2019.nc
+CLMNLDAS2.Precip:mapalgo=none
+CLMNLDAS2.Precip:meshfile=none
+CLMNLDAS2.Precip:tintalgo=nearest
+CLMNLDAS2.Precip:taxmode=cycle
+CLMNLDAS2.Precip:dtlimit=30
+
+CLMNLDAS2.TPQW:datafiles=\$CLM_USRDAT_DIR/clmforc.NLDAS2.c2025.TPQWL.gothic.2000-2009.nc,\$CLM_USRDAT_DIR/clmforc.NLDAS2.c2025.TPQWL.gothic.2010-2019.nc
+CLMNLDAS2.TPQW:mapalgo=none
+CLMNLDAS2.TPQW:meshfile=none
+CLMNLDAS2.TPQW:taxmode=cycle
+CLMNLDAS2.TPQW:dtlimit=30
+! Omit incoming LW
+CLMNLDAS2.TPQW:datavars=TBOT Sa_tbot,WIND Sa_wind,QBOT Sa_shum,PSRF Sa_pbot
+EOF
 ```
