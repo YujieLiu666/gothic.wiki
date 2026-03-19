@@ -53,7 +53,13 @@ And then I make one change to `xmlchange`:
 cd /glade/work/lyujie/gothic/conifer_test0
 ./xmlchange --force CLM_USRDAT_DIR=/glade/derecho/scratch/lyujie/nldas/gothic_conifer/NLDAS_2025
 ```
-Then
+Then, I have to comment out this line in `user_nl_clm`
+
+```
+min_critical_dayl_method = 'Constant'
+```
+
+Next, 
 ```
 ./case.setup
 ./case.build
