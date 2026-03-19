@@ -34,5 +34,6 @@ Then I did some `xlmchange`
  1031  ./xmlchange DATM_YR_START=2000,DATM_YR_END=2000,DATM_YR_ALIGN=2000
  1032  ./xmlchange CLM_ACCELERATED_SPINUP=on,CLM_FORCE_COLDSTART=on
  1033  ./xmlchange RUN_STARTDATE=1000-01-01
+ 1034  ./case.setup
 ```
 I check user_nl_clm, changed the surface data, and uncomment `min_critical_dayl_method = 'Constant'`
