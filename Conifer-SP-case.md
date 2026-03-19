@@ -47,7 +47,7 @@ tail -n 10 user_nl_clm
 ```
 Then, I check 'user_nl_datm_streams', but I did not make any changes.
 
-I checked `reply.sh` for the aspen SP case, it is not empty!!!
+I checked `reply.sh` for the aspen SP case, it is not empty!!! Question: Why???
 And then I make one change to `xmlchange`:
 ```
 cd /glade/work/lyujie/gothic/conifer_test0
