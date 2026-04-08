@@ -100,7 +100,10 @@ CLMNLDAS2.TPQW:dtlimit=30
 CLMNLDAS2.TPQW:datavars=TBOT Sa_tbot,WIND Sa_wind,QBOT Sa_shum,PSRF Sa_pbot
 EOF
 ```
-
+I changed the wall time
+```
+./xmlchange JOB_WALLCLOCK_TIME=06:00:00
+```
 Then, submit case: 
 
 ```
