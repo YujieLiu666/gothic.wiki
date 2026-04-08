@@ -112,4 +112,4 @@ Then, submit case:
 ./case.submit
 qstat -u $USER
 ```
-Then the job `5761097` and `5761098` is running. 
+Then the job `5761285` and `5761286` is running. 
