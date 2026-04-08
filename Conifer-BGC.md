@@ -107,4 +107,6 @@ Then, submit case:
 ./case.setup
 ./case.build
 ./case.submit
+qstat -u $USER
 ```
+Then the job `5761097` and `5761098` is running. 
