@@ -1,3 +1,5 @@
+# SP case
+
 Download surface data 
 
 ```
@@ -77,11 +79,7 @@ After running, the output can be found here:
 ```
 /glade/derecho/scratch/lyujie/gothic/archive/conifer_test0/lnd/hist
 ```
-# SP case 
-Before BGC, I set up SP case and it works. Results can be check here: 
-```
-cd /glade/derecho/scratch/lyujie/gothic/archive/conifer_test0/lnd/hist
-```
+
 # AD
 Create a new case:
 I do not use ` --user-mods-dir /glade/derecho/scratch/lyujie/nldas/gothic/user_mods `. Because I get error message after case.build
