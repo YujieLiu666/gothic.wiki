@@ -1,5 +1,5 @@
 # SP case 
-Before BGC, I set up SP case and it works
+Before BGC, I set up SP case and it works. Results can be check here: 
 ```
 cd /glade/derecho/scratch/lyujie/gothic/archive/conifer_test0/lnd/hist
 ```
