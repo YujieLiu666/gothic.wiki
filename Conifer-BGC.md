@@ -1,3 +1,8 @@
+# SP case 
+Before BGC, I set up SP case and it works
+```
+cd /glade/derecho/scratch/lyujie/gothic/archive/conifer_test0/lnd/hist
+```
 # AD
 Create a new case:
 I do not use ` --user-mods-dir /glade/derecho/scratch/lyujie/nldas/gothic/user_mods `. Because I get error message after case.build
