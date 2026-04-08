@@ -100,3 +100,11 @@ CLMNLDAS2.TPQW:dtlimit=30
 CLMNLDAS2.TPQW:datavars=TBOT Sa_tbot,WIND Sa_wind,QBOT Sa_shum,PSRF Sa_pbot
 EOF
 ```
+
+Then, submit case: 
+
+```
+./case.setup
+./case.build
+./case.submit
+```
