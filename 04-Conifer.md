@@ -189,4 +189,16 @@ Then, submit case:
 ./case.submit
 qstat -u $USER
 ```
-Then the job `5761285` and `5761286` is running. 
+# AD (try another time)
+
+```
+cd /glade/u/home/lyujie/code/my_ctsm_code/cime/scripts
+CASEDIR="/glade/work/lyujie/gothic/conifer_AD"
+./create_newcase \
+    --case "${CASEDIR}" \
+    --res CLM_USRDAT \
+    --compset 2000_DATM%1PT_CLM60%BGC_SICE_SOCN_SROF_SGLC_SWAV_SESP \
+    --output-root /glade/derecho/scratch/lyujie/gothic \
+    --run-unsupported \
+    --user-mods-dir /glade/derecho/scratch/lyujie/nldas/gothic/user_mods
+```
