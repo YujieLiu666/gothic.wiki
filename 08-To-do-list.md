@@ -1,5 +1,5 @@
 To do:
 
-* precip 125%
-* parameter files based on NEON observations 
-* update surface data ….
+* Precip 125%
+* Parameter files based on NEON observations 
+* Updated surface file
