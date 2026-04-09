@@ -202,3 +202,8 @@ CASEDIR="/glade/work/lyujie/gothic/conifer_AD"
     --run-unsupported \
     --user-mods-dir /glade/derecho/scratch/lyujie/nldas/gothic/user_mods
 ```
+If the job is not done within 6 hours, modify STOP_N
+
+```
+./xmlchange --force --force STOP_N=50
+```
