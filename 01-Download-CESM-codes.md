@@ -37,3 +37,9 @@ Loading python environment support
 module load conda
 ./py_env_create
 ```
+
+Activate conda environment 
+```
+conda activate ctsm_pylib
+conda deactivate
+```
