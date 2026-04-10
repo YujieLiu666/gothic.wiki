@@ -1,15 +1,23 @@
 Navigate to scratch 
 ```
 cd /glade/derecho/scratch/lyujie/gothic/conifer_AD/run
-```
-The most recent output file is 'conifer_AD.clm2.h0a.1081-01-01-00000.nc'
+
+Then I want to add another version of codes to branch:
 
 ```
-./xmlchange CONTINUE_RUN=FALSE
-./xmlchange --force RESUBMIT=3 
+# See available local branches
+git branch
+
+# Fetch all remote branches, tags, and updates from all remotes
+git fetch --all --tags
+
+# List all tags and filter for a specific CTSM version (here: 5.3.069)
+git tag | grep ctsm5.3.069
+
+# Create a new local branch named "ctsm5.3.069_branch"
+# and point it to the tag "ctsm5.3.069"
+git checkout -b ctsm5.3.069_branch ctsm5.3.069
+
+# Switch to an existing local branch "ctsm5.4.021"
+git switch ctsm5.4.021
 ```
-
-Submitted job case.run with id 5766074.desched1
-
-Try stop_n = 50 if AD is not done within 6 hours. 
-./xmlchange --force RESUBMIT=1
